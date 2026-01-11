@@ -1,0 +1,5 @@
+{
+  "name": "symlink-test-plugin",
+  "version": "1.0.0",
+  "description": "Test plugin to verify symlink resolution during installation"
+}

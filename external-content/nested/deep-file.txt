@@ -1,0 +1,2 @@
+This is a deeply nested file in external-content/nested/
+It should also be copied if symlinks are fully resolved.

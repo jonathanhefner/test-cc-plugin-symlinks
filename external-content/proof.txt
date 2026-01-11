@@ -1,0 +1,3 @@
+THIS FILE ORIGINATED FROM external-content/ DIRECTORY
+If you see this in the plugin cache, the symlink was resolved!
+Timestamp: Verification Test
